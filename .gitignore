@@ -1,0 +1,10 @@
+# Credentials - DO NOT upload
+includes/db.php
+
+# Uploaded files
+assets/uploads/incidents/
+assets/uploads/profiles/
+
+# System files
+.DS_Store
+Thumbs.db
