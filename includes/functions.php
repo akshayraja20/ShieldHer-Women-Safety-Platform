@@ -8,9 +8,9 @@ require_once __DIR__ . '/../PHPMailer/src/Exception.php';
 require_once __DIR__ . '/../PHPMailer/src/PHPMailer.php';
 require_once __DIR__ . '/../PHPMailer/src/SMTP.php';
 
-// ⚠️ SIRF YAHAN APP PASSWORD DAALO (Gmail same hai)
+
 define('MAIL_FROM',     'bigakshay803@gmail.com');
-define('MAIL_PASSWORD', 'idju uuux glbm hxci'); // ← Naya App Password yahan
+define('MAIL_PASSWORD', 'idju uuux glbm mazzi'); // 
 define('MAIL_NAME',     'ShieldHer Safety App');
 
 function startSession() {
